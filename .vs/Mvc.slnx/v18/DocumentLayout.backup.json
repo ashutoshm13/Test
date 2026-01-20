@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|c:\\users\\ahmad ali\\source\\repos\\mvc\\mvc\\views\\tasks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\tasks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|c:\\users\\ahmad ali\\source\\repos\\mvc\\mvc\\views\\tasks\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\tasks\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|c:\\users\\ahmad ali\\source\\repos\\mvc\\mvc\\helper\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|solutionrelative:mvc\\helper\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|c:\\users\\ahmad ali\\source\\repos\\mvc\\mvc\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|solutionrelative:mvc\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|c:\\users\\ahmad ali\\source\\repos\\mvc\\mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|solutionrelative:mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|c:\\users\\ahmad ali\\source\\repos\\mvc\\mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|solutionrelative:mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|c:\\users\\ahmad ali\\source\\repos\\mvc\\mvc\\models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D52C583-B0F3-486A-8504-FD14C0EAC685}|Mvc\\Mvc.csproj|solutionrelative:mvc\\models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 392,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Views\\Tasks\\Create.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Tasks\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Views\\Tasks\\Create.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Tasks\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T11:26:34.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Views\\Tasks\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Tasks\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Views\\Tasks\\Index.cshtml*",
+              "RelativeToolTip": "Mvc\\Views\\Tasks\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T11:25:46.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Program.cs",
+              "RelativeDocumentMoniker": "Mvc\\Program.cs",
+              "ToolTip": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Program.cs",
+              "RelativeToolTip": "Mvc\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:38:09.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\appsettings.json",
+              "RelativeDocumentMoniker": "Mvc\\appsettings.json",
+              "ToolTip": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\appsettings.json",
+              "RelativeToolTip": "Mvc\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-10T12:55:36.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskModel.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Models\\TaskModel.cs",
+              "RelativeDocumentMoniker": "Mvc\\Models\\TaskModel.cs",
+              "ToolTip": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Models\\TaskModel.cs",
+              "RelativeToolTip": "Mvc\\Models\\TaskModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T12:53:13.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Helper\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "Mvc\\Helper\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Helper\\TaskRepository.cs",
+              "RelativeToolTip": "Mvc\\Helper\\TaskRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwDYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T12:46:00.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Mvc\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Mvc\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T12:39:26.101Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 392,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

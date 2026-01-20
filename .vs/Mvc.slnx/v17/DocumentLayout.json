@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|Mvc\\Mvc.csproj|c:\\users\\ahmad ali\\source\\repos\\mvc\\mvc\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|Mvc\\Mvc.csproj|solutionrelative:mvc\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Mvc\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\ahmad ali\\source\\repos\\Mvc\\Mvc\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Mvc\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA9wDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:49:52.235Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
